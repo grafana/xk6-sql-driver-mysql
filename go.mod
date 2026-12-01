@@ -3,7 +3,7 @@ module github.com/grafana/xk6-sql-driver-mysql
 go 1.26.0
 
 require (
-	github.com/go-sql-driver/mysql v1.10.1
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/grafana/sobek v0.0.0-20261105103427-a5b602015248
 	github.com/grafana/xk6-sql v1.2.4
 	github.com/stretchr/testify v1.12.1
